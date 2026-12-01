@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASHILE AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>ASHILE AI</h1>
+        <p>Your Smart AI Assistant</p>
+    </header>
+
+    <div id="chat-box">
+        <div class="message bot">
+            Karibu ASHILE AI! Niulize swali lolote.
+        </div>
+    </div>
+
+    <div class="input-area">
+        <input id="user-input"
+        type="text"
+        placeholder="Andika swali lako hapa...">
+
+        <button id="send-btn">Tuma</button>
+    </div>
+
+    <button id="clear-btn">Futa mazungumzo</button>
+</div>
+
+<footer>
+    © 2026 ASHILE AI. All Rights Reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
